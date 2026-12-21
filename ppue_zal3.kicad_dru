@@ -1,0 +1,5 @@
+(version 1)
+# Podluzny otwor pozycjonujacy gniazda USB-C (JAE DX07) lezy z zalozenia blisko pol lutowniczych.
+(rule "J4 otwor pozycjonujacy"
+	(condition "A.memberOfFootprint('J4') && A.Pad_Type == 'NPTH, mechanical'")
+	(constraint edge_clearance (min 0.25mm)))

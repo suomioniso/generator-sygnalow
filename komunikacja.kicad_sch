@@ -5,6 +5,121 @@
 	(uuid "4c64083c-b17d-4f30-a406-3749419df3b4")
 	(paper "A4")
 	(lib_symbols
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:USB_C_Receptacle_USB2.0_14P"
 			(pin_names
 				(offset 1.016)
@@ -3808,10 +3923,6 @@
 		(uuid "3e2ad3d8-88b7-409e-9396-3f646b04821d")
 	)
 	(no_connect
-		(at 48.26 74.93)
-		(uuid "47479759-c97d-4a02-a45e-f49a48c3b412")
-	)
-	(no_connect
 		(at 115.57 82.55)
 		(uuid "7265c791-a2bd-4911-a225-0e72b68deddd")
 	)
@@ -3830,10 +3941,6 @@
 	(no_connect
 		(at 115.57 87.63)
 		(uuid "c0ceac04-0704-4ae4-83cf-12f5c88afb28")
-	)
-	(no_connect
-		(at 48.26 69.85)
-		(uuid "e39843b1-038f-4704-9dc3-39ecb544e9f9")
 	)
 	(no_connect
 		(at 156.21 72.39)
@@ -6573,6 +6680,348 @@
 			(project "ppue_zal3"
 				(path "/a77d4d4f-42fd-42fd-a224-30c3fe8a47f9/cf1bd630-4485-4f75-ba59-28e6e294327f"
 					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 48.26 67.31) (xy 48.26 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "042bf148-12c5-480d-b8b9-3b3df44bd765")
+	)
+	(wire
+		(pts
+			(xy 48.26 72.39) (xy 48.26 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b1d0c0e-6779-4264-b5a3-5f5200c1dde1")
+	)
+	(wire
+		(pts
+			(xy 204.47 78.74) (xy 200.66 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4abc720-228a-4ecb-bd9a-9d94664d9d1b")
+	)
+	(wire
+		(pts
+			(xy 200.66 78.74) (xy 200.66 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "537afd94-b2d1-42f0-8d01-5900b51af2b6")
+	)
+	(wire
+		(pts
+			(xy 200.66 80.01) (xy 200.66 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84c1291d-d9f7-4e2e-9bef-9ed1fea5a646")
+	)
+	(wire
+		(pts
+			(xy 200.66 81.28) (xy 204.47 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37fe0219-4a58-4b0d-abf9-142c33b76209")
+	)
+	(junction
+		(at 200.66 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5cc4a9b2-8d52-490c-86c4-af678a6ed607")
+	)
+	(symbol
+		(lib_id "power:GND1")
+		(at 200.66 80.01 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5c51a075-d791-430d-a352-edc3a7d3cce0")
+		(property "Reference" "#PWR093"
+			(at 194.31 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND1"
+			(at 195.58 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "14402d20-a995-4bd4-8703-daf43ae1d893")
+		)
+		(instances
+			(project "ppue_zal3"
+				(path "/a77d4d4f-42fd-42fd-a224-30c3fe8a47f9/cf1bd630-4485-4f75-ba59-28e6e294327f"
+					(reference "#PWR093")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 204.47 88.9)
+		(uuid "e09d5ac8-f7a3-437a-a35a-768b9f6a46a4")
+	)
+	(no_connect
+		(at 234.95 88.9)
+		(uuid "e5dc063b-fb14-4670-b5a7-39c95c95aabb")
+	)
+	(no_connect
+		(at 234.95 78.74)
+		(uuid "a387078e-9090-468d-8d77-86b42e596575")
+	)
+	(no_connect
+		(at 234.95 81.28)
+		(uuid "2271daa4-8e3c-4580-9ba7-c99503bc5c1d")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 83.82 66.04 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e5813d9e-622c-4d09-bb0f-6a374dd3b3d9")
+		(property "Reference" "#FLG06"
+			(at 83.82 67.945 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 83.82 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5ae61f20-f54f-4388-9c23-7fc4e90a1ac2")
+		)
+		(instances
+			(project "ppue_zal3"
+				(path "/a77d4d4f-42fd-42fd-a224-30c3fe8a47f9/cf1bd630-4485-4f75-ba59-28e6e294327f"
+					(reference "#FLG06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 138.43 54.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "97a7f24a-bee9-4205-84d2-2a04839d6785")
+		(property "Reference" "#FLG07"
+			(at 138.43 52.705 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 138.43 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 138.43 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 138.43 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b36d542a-7968-464f-8aa6-bff78f54785c")
+		)
+		(instances
+			(project "ppue_zal3"
+				(path "/a77d4d4f-42fd-42fd-a224-30c3fe8a47f9/cf1bd630-4485-4f75-ba59-28e6e294327f"
+					(reference "#FLG07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 50.8 35.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c6b9c032-eb61-4e43-8815-ba22e214638c")
+		(property "Reference" "#FLG08"
+			(at 50.8 33.655 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 50.8 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d2f7a9e4-e88a-42b8-9335-e0fccd4e37ca")
+		)
+		(instances
+			(project "ppue_zal3"
+				(path "/a77d4d4f-42fd-42fd-a224-30c3fe8a47f9/cf1bd630-4485-4f75-ba59-28e6e294327f"
+					(reference "#FLG08")
 					(unit 1)
 				)
 			)
