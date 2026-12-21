@@ -1,0 +1,13 @@
+# KiCad: pliki lokalne, kopie i cache
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.lck
+~*
+_autosave-*
+*.bak
+
+# LTspice: wyniki symulacji (do odtworzenia z .asc)
+*.raw
+*.log
+*.net

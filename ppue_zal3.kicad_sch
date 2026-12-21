@@ -1,0 +1,182 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "a77d4d4f-42fd-42fd-a224-30c3fe8a47f9")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 22.86 41.91)
+		(size 74.93 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 244 255 24 1.0000)
+		)
+		(uuid "4bed8b6c-96a7-4704-9e6c-f0f3b8df6f2c")
+		(property "Sheetname" "Zasilanie"
+			(at 22.86 35.4834 0)
+			(effects
+				(font
+					(size 12.7 12.7)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "zasilanie.kicad_sch"
+			(at 22.86 90.7546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ppue_zal3"
+				(path "/a77d4d4f-42fd-42fd-a224-30c3fe8a47f9"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 139.065 115.57)
+		(size 144.145 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 57 255 44 1.0000)
+		)
+		(uuid "58355a0b-7bd3-45ca-8552-0319af0b4ca2")
+		(property "Sheetname" "filtry_wzmacniacze"
+			(at 139.065 109.1434 0)
+			(effects
+				(font
+					(size 12.7 12.7)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "filtry.kicad_sch"
+			(at 139.065 159.3346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ppue_zal3"
+				(path "/a77d4d4f-42fd-42fd-a224-30c3fe8a47f9"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 177.8 39.37)
+		(size 37.465 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 99 142 1.0000)
+		)
+		(uuid "c9ca02e2-2d3c-45a5-8ee3-5984e156f01d")
+		(property "Sheetname" "uC"
+			(at 177.8 32.8291 0)
+			(effects
+				(font
+					(size 12.9286 12.9286)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 177.8 84.4046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ppue_zal3"
+				(path "/a77d4d4f-42fd-42fd-a224-30c3fe8a47f9"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 16.51 134.62)
+		(size 97.79 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 177 125 255 1.0000)
+		)
+		(uuid "cf1bd630-4485-4f75-ba59-28e6e294327f")
+		(property "Sheetname" "Komunikacja"
+			(at 16.51 128.1934 0)
+			(effects
+				(font
+					(size 12.7 12.7)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "komunikacja.kicad_sch"
+			(at 16.51 169.4946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ppue_zal3"
+				(path "/a77d4d4f-42fd-42fd-a224-30c3fe8a47f9"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

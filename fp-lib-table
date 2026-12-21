@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "graf")(type "KiCad")(uri "${KIPRJMOD}/graf.pretty")(options "")(descr ""))
+)

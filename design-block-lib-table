@@ -1,0 +1,4 @@
+(design_block_lib_table
+  (version 7)
+  (lib (name "LT1498IN8_PBF")(type "KiCad")(uri "${KIPRJMOD}/LT1498IN8_PBF")(options "")(descr ""))
+)
